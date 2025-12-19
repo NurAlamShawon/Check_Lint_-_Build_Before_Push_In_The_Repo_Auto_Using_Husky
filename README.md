@@ -332,7 +332,7 @@ nc   # npm check
 
 ---
 
-# 🧩 PART 3 — Husky (Pre-Commit Guard)
+# 🧩 PART 3 — Husky (Pre-Commit Guard) (Husky Install Part)
 
 Husky prevents broken code from being committed.
 
